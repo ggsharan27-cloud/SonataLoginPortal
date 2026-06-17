@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonata Software Login Portal</title>
+
+    <!-- Browser Tab Icon -->
+    <link rel="icon" type="image/png" href="Logo.png">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#0f4c81,#2a9df4,#7b2cbf);
+            overflow:hidden;
+            position:relative;
+        }
+
+        /* Watermark Logo */
+
+        body::before{
+            content:"";
+            position:absolute;
+            width:700px;
+            height:700px;
+            background:url("Logo.png") no-repeat center;
+            background-size:contain;
+            opacity:0.08;
+            top:50%;
+            left:50%;
+            transform:translate(-50%,-50%);
+        }
+
+        /* Main Card */
+
+        .container{
+            width:950px;
+            height:550px;
+            display:flex;
+            border-radius:20px;
+            overflow:hidden;
+            box-shadow:0 15px 40px rgba(0,0,0,0.3);
+            z-index:1;
+        }
+
+        /* Left Panel */
+
+        .left-panel{
+            width:45%;
+            background:linear-gradient(135deg,#003566,#0077b6);
+            color:white;
+
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+
+            text-align:center;
+            padding:30px;
+        }
+
+        .employee-img{
+            width:220px;
+            margin-bottom:25px;
+            border-radius:50%;
+            background:white;
+            padding:10px;
+        }
+
+        .left-panel h1{
+            font-size:40px;
+            margin-bottom:10px;
+        }
+
+        .left-panel h3{
+            font-weight:normal;
+            margin-bottom:20px;
+        }
+
+        .left-panel p{
+            font-size:15px;
+            line-height:1.6;
+        }
+
+        /* Right Panel */
+
+        .right-panel{
+            width:55%;
+            background:white;
+            padding:60px;
+        }
+
+        .right-panel h2{
+            text-align:center;
+            margin-bottom:30px;
+            color:#333;
+            font-size:34px;
+        }
+
+        label{
+            display:block;
+            margin-top:15px;
+            margin-bottom:5px;
+            font-weight:bold;
+            color:#444;
+        }
+
+        input{
+            width:100%;
+            padding:14px;
+            border:1px solid #ccc;
+            border-radius:8px;
+            font-size:15px;
+        }
+
+        input:focus{
+            outline:none;
+            border-color:#2a9df4;
+            box-shadow:0 0 8px rgba(42,157,244,0.3);
+        }
+
+        .forgot{
+            text-align:right;
+            margin-top:10px;
+        }
+
+        .forgot a{
+            text-decoration:none;
+            color:#2a9df4;
+            font-size:14px;
+        }
+
+        button{
+            width:100%;
+            margin-top:25px;
+            padding:14px;
+            border:none;
+            border-radius:8px;
+            background:#2a9df4;
+            color:white;
+            font-size:16px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#0f4c81;
+        }
+
+        .footer{
+            text-align:center;
+            margin-top:20px;
+            color:gray;
+            font-size:13px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left-panel">
+
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+             alt="Employee"
+             class="employee-img">
+
+        <h1>SONATA SOFTWARE</h1>
+
+        <h3>Employee Login Portal</h3>
+
+        <p>
+            Welcome to Sonata Software.<br>
+            Please enter your credentials to access the dashboard securely.
+        </p>
+
+    </div>
+
+    <div class="right-panel">
+
+        <h2>Login</h2>
+
+        <form id="loginForm" action="/login" method="post">
+
+            <label>Email ID</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+            <label>Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+            <div class="forgot">
+                <a href="#">Forgot Password?</a>
+            </div>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <div class="footer">
+            © 2026 Sonata Software. All Rights Reserved.
+        </div>
+
+    </div>
+
+</div>
+
+
+</body>
+</html>
